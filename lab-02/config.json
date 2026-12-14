@@ -1,0 +1,21 @@
+{
+  "variant": 71,
+  "nodes": 1250,
+  "failure_fraction": 0.04,
+  "lookups": 16650,
+  "bit_width": 16,
+  "duration_s": 600,
+  "bin_s": 10,
+  "seed": 710416650,
+  "link_ms": 12,
+  "rpc_timeout_ms": 72,
+  "lookup_timeout_ms": 300,
+  "stabilize_s": 15,
+  "successor_list_size": 5,
+  "replicas": 3,
+  "keys": 10000,
+  "churn_step_s": 2,
+  "churn_batch": 5,
+  "burst_s": 300,
+  "rejoin_s": 24
+}
